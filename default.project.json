@@ -15,6 +15,9 @@
     "ServerScriptService": {
       "Main": {
         "$path": "src/server"
+      },
+      "Classes": {
+        "$path": "src/classes"
       }
     },
 
